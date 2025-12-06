@@ -1,0 +1,29 @@
+/* hero.css *//* -----------------------------------------
+   HERO SECTIONS
+------------------------------------------*/
+
+.hero {
+    text-align: center;
+    padding: 30px 20px;
+
+
+.inner-hero {
+    padding: 40px 20px;
+    background: linear-gradient(to bottom, #000000, #111111);
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    font-weight: bold;
+    color: #FDB500;
+}
+
+.hero h2 {
+    font-size: 1.4rem;
+    margin-top: 10px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}

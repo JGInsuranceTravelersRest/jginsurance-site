@@ -1,0 +1,139 @@
+/* main.css *//* -----------------------------------------
+   MAIN GLOBAL STYLES
+------------------------------------------*/
+
+:root {
+    --gold: #FDB500;
+    --black: #000000;
+    --white: #FFFFFF;
+    --gray: #E5E5E5;
+    --dark-gray: #1A1A1A;
+    --font-main: "Georgia", serif;
+    --font-header: "Georgia", serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--white);
+    font-family: var(--font-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header Image */
+.header-img {
+    width: 100%;
+    display: block;
+}
+
+/* Sections */
+.content-section {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: var(--dark-gray);
+    border: 2px solid var(--gold);
+    border-radius: 10px;
+}
+
+/* Centered text */
+.center-text {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Hero shared formatting */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, #000000, #1A1A1A);
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    color: var(--gold);
+}
+
+.hero h2 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* Inner hero on subpages */
+.inner-hero {
+    padding: 40px 20px;
+    background: linear-gradient(to bottom, #000000, #111111);
+}
+
+/* Main button grid */
+.button-grid {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.big-button {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    background: var(--gold);
+    color: var(--black);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    transition: all 0.2s ease;
+}
+
+.big-button:hover {
+    background: #ffcc44;
+}
+
+/* Testimonials */
+.testimonial-card {
+    background: #111111;
+    border: 2px solid var(--gold);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.testimonial-author {
+    text-align: right;
+    margin-top: 10px;
+    color: var(--gold);
+}
+
+/* QR Image */
+.qr-img {
+    width: 260px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 40px;
+    background: #0A0A0A;
+    color: var(--white);
+    font-size: 0.9rem;
+    border-top: 2px solid var(--gold);
+}

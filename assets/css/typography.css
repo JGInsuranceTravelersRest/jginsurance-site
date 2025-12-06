@@ -1,0 +1,24 @@
+/* typography.css *//* -----------------------------------------
+   TYPOGRAPHY & HEADINGS
+------------------------------------------*/
+
+h1, h2, h3 {
+    font-family: "Georgia", serif;
+    color: #FDB500;
+}
+
+p, li {
+    font-size: 1.05rem;
+    color: #ffffff;
+}
+
+/* Service list styling */
+.service-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 20px 0;
+}
+
+.service-list li {
+    margin: 10px 0;
+}

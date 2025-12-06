@@ -1,0 +1,48 @@
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+
+
+/* buttons.css *//* -----------------------------------------
+   BUTTONS
+------------------------------------------*/
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #FDB500;
+    color: #000000;
+    font-weight: bold;
+    font-size: 1.15rem;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: 0.2s ease;
+}
+
+.cta-button:hover {
+    background: #ffcc44;
+    color: #000000;
+}
+
+.big-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    background: #FDB500;
+    color: #000000;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.2s ease;
+}
+
+.big-button:hover {
+    background: #ffcc44;
+}

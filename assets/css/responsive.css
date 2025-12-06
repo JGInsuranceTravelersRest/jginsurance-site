@@ -1,0 +1,23 @@
+/* responsive.css *//* -----------------------------------------
+   RESPONSIVE DESIGN
+------------------------------------------*/
+
+@media (min-width: 600px) {
+    .button-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (min-width: 900px) {
+    .button-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .content-section {
+        padding: 30px;
+    }
+}
